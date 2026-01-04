@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweetheart Bakery</title>
+    <link rel="stylesheet" href="pasteleria.css">
+    <link rel="icon" href="">
+</head>
+
+<body>
+    <header id="Inicio">
+        <nav>
+            <div class="logo">
+                <img src="logo.png" alt="">
+            </div>
+            <div class="nav">
+                <ul>
+                    <li><a href="#Inicio">Inicio</a></li>
+                    <li><a href="categorias.html">Categorias</a></li>
+                    <li><a href="sobrenosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="contacto.html">Perfil</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        
+        <div class="imgheaderbox">
+            <img src="logo.png" alt="">
+            <h1>Sweetheart<br>Bakery</h1>
+        </div>
+
+        <div class="pepon">
+        <h2>!Los Favotitos!</h2>
+        <p>Conoce lo que esta en tendencia para tus meriendas</p>
+        </div>
+        <section class="divcarrusel">
+        <div class="carrusel">
+            <button class="prev" onclick="scrol(-1)">‹</button>
+            <div class="slides" id="slides">
+                <div class="slide">
+                    <h3>Cupcake</h3><img src="cupcakes.jpg"><p>$1000</p><button>Comprar</button>
+                </div>
+                <div class="slide">
+                    <h3>Cookies</h3><img src="cookies.jpg"><p>$1500</p><button>Comprar</button>
+                </div>
+                <div class="slide">
+                    <h3>Brownies</h3><img src="brownies.jpg"><p>$2000</p><button>Comprar</button>
+                </div>
+                <div class="slide">
+                    <h3>Macarons</h3><img src="macarons.jpg"><p>$7000</p><button>Comprar</button>
+                </div>
+                <div class="slide">
+                    <h3>Batidos</h3><img src="batidos.jpg"><p>$3000</p><button>Comprar</button>
+                </div>
+                <div class="slide">
+                    <h3>Tortas</h3><img src="tortitas.jpg"><p>$3000</p><button>Comprar</button>
+                </div>
+            </div>
+            <button class="next" onclick="scrol(1)">›</button>
+        </div>
+    </section>
+
+    <section class="cafeteria">
+        <div>
+        <h2>Nuestra Cafeteria</h2>
+        <p>Disfrutá del aroma y sabor de nuestros<br>cafés recién hechos, perfectos para<br>acompañar tus dulces favoritos</p>
+        </div>
+        <img src="cafe.jpg" alt="">
+    </section>
+    <section class="cookies">
+        <h2>Cookies</h2>
+        <p>Crujientes por fuera, suaves por dentro y hechas con amor<br>en cada bocado. Nuestras cookies son el acompañamiento perfecto<br>para tus momentos más dulces</p>
+        <ul>
+            <li><h3>Chocolate</h3><img src="1.png" alt=""></li>
+            <li><h3>Lemon</h3><img src="2.png" alt=""></li>
+            <li><h3>Caramel</h3><img src="3.png" alt=""></li>
+        </ul>
+        <ul>
+            <li><h3>Sweetheart</h3><img src="4.png" alt=""></li>
+            <li><h3>Rainbow</h3><img src="5.png" alt=""></li>
+            <li><h3>Red Velvet</h3><img src="6.png" alt=""></li>
+        </ul>
+    </section>
+
+    <section class="pasteleria">
+        <img src="pasteleria.jpeg" alt="">
+        <p>En nuestra SweetheartBakery, cada creación nace <br>de la pasión por lo artesanal y el amor por los detalles.
+Combinamos <br> recetas tradicionales con un toque moderno para ofrecer tortas, infuciones, <br> variedad de cookies y delicias únicas tanto dulces como saladas, hechas <br> con ingredientes frescos y mucho corazón. Queremos que cada visita sea u na <br> experiencia dulce, acogedora y llena de encanto, donde siempre haya <br> algo especial esperándote.</p>
+    </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <ul>
+                <li><a href="">Terminos y condiciones</a></li>
+                <li><a href="">Politica de privacidad</a></li>
+                <li><a href="">Contacto</a></li>
+                <li><a href="">Acerca de</a></li>
+            </ul>
+        </div>
+        <div class="footer-media">
+            <ul>
+                <li><a target="_blank" href="https://www.facebook.com/"><img src="facebook.png" alt=""></a>
+                </li>
+                <li><a target="_blank" href="https://x.com/"><img src="twitter.png" alt=""></a></li>
+                <li><a target="_blank" href="https://www.instagram.com/"><img src="instagram.png" alt=""></a>
+                </li>
+            </ul>
+        </div>
+        <p>© 2025 SweetheartBakery. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        let index = 0;
+        const slides = document.getElementById("slides");
+        const total = document.querySelectorAll(".slide").length;
+        const visibles = 3;
+
+        function scrol(direccion) {
+            index += direccion;
+            if (index < 0) index = 0;
+            if (index > total - visibles) index = total - visibles;
+            const move = -(index * (100 / visibles));
+            slides.style.transform = `translateX(${move}%)`;
+        }
+    </script>
+</body>
+
+</html>
